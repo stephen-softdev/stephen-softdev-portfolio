@@ -1,22 +1,21 @@
 import React from "react";
 import "./Hero.css";
 import profile from "../assets/stephen-softdev.jpeg";
-import bg from "../assets/bgii.avif";
+import bg from "../assets/hero_bg.png";
 
 function Hero() {
   return (
-    <section className="hero" style={{ backgroundImage: `url(${bg})` }}>
+    <section id="home" className="hero" style={{ backgroundImage: `url(${bg})` }}>
       
       <nav className="navbar">
         <h2 className="logo">StephenSoftDev</h2>
 
         <ul>
-          <li>Home</li>
-          <li>About</li>
-          <li>Experience</li>
-          <li>Portfolio</li>
-          <li>News</li>
-          <li>Contact</li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
